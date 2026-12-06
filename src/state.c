@@ -13,7 +13,7 @@
     void display_states(void) {
 
     printf("========================== %s", OTHERLINE);
-    printf("=== SESSION STADISTICS === %s", OTHERLINE);
+    printf("=== SESSION STATISTICS === %s", OTHERLINE);
     printf("========================== %s", OTHERLINE);
 
     printf("%s: %d %s%s: %d %s%s: %d %s%s: %d %s%s: %d %s%s: %d %s%s: %d %s %s",

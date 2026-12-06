@@ -1,5 +1,7 @@
 #include <stdio.h>
+#include <stdlib.h>
 #include "../include/config.h"
+#include "../include/menu.h"
 
 
 static void menu_display(void) {
@@ -12,22 +14,31 @@ static void menu_display(void) {
 }
 
 static int menu_read_option(void) {
-    int option;
-    int c;
+    char option[32];
+    char *fin;
+    long number;
 
-    printf("selected an option: ");
+    printf("Select option: ");
 
-    if(scanf("%d", &option) != 1) {
-        while ((c = getchar()) != '\n' && c != EOF) {
-        }
-        if(c == EOF){
-            option = 0;
-        } else {
-            option = -1;
-        }
+    if (fgets(option, sizeof option, stdin) == NULL) {
+        return 0;
     }
 
-    return option;
+    number = strtol(option, &fin, 10);
+
+    if(number > 5 || number < 0) {
+        return -1;
+    }
+
+    if (fin == option) {
+        return -1;
+    }
+
+    if (*fin != '\n' && *fin != '\0') {
+        return -1;
+    }
+
+    return (int)number;
 }
 
 static void menu_handle_option(int option) {

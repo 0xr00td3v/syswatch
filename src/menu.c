@@ -2,7 +2,7 @@
 #include <stdlib.h>
 #include "../include/config.h"
 #include "../include/menu.h"
-
+#include "../include/state.h"
 
 static void menu_display(void) {
     printf("[1] System Information %s", OTHERLINE);
@@ -44,18 +44,28 @@ static int menu_read_option(void) {
 static void menu_handle_option(int option) {
     switch (option) {
         case 1:
+            totalOperations++;
+            SystemInfoRequests++;
             printf("Not implemented yet %s", OTHERLINE);
             break;
         case 2:
+            totalOperations++;
+            MemoryRequests++;
             printf("Not implemented yet %s", OTHERLINE);
             break;
         case 3:
+            totalOperations++;
+            CPUrequest++;
             printf("Not implemented yet %s", OTHERLINE);
             break;
         case 4:
-            printf("Not implemented yet %s", OTHERLINE);
+            totalOperations++;
+            StatisticsRequests++;
+            display_states();
             break;
         case 5:
+            totalOperations++;
+            AboutRequests++;
             printf("Not implemented yet %s", OTHERLINE);
             break;
         case 0:
@@ -63,6 +73,7 @@ static void menu_handle_option(int option) {
             break;
 
         default:
+            InvalidInputs++;
             printf("============= invalid input ============= %s", OTHERLINE);
             break;
     }

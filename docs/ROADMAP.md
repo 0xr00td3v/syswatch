@@ -14,52 +14,52 @@ Each milestone must be implemented in an independent branch, validated, and inte
 
 **Branch:** `feat/bootstrap`
 
-- [ ] Initialize the Git repository.
-- [ ] Establish the project directory structure.
-- [ ] Define application metadata using macros.
-- [ ] Implement header guards.
-- [ ] Implement the application entry point.
-- [ ] Compile and execute the application.
-- [ ] Validate the expected output.
-- [ ] Open and merge the pull request.
+- [x] Initialize the Git repository.
+- [x] Establish the project directory structure.
+- [x] Define application metadata using macros.
+- [x] Implement header guards.
+- [x] Implement the application entry point.
+- [x] Compile and execute the application.
+- [x] Validate the expected output.
+- [x] Open and merge the pull request.
 
 ## Milestone 02 — Interactive Menu
 
 **Branch:** `feat/interactive-menu`
 
-- [ ] Define the public menu interface.
-- [ ] Implement the menu module.
-- [ ] Display available application options.
-- [ ] Implement the main interaction loop.
-- [ ] Handle user input.
-- [ ] Validate invalid options.
-- [ ] Implement the exit option.
-- [ ] Open and merge the pull request.
+- [x] Define the public menu interface.
+- [x] Implement the menu module.
+- [x] Display available application options.
+- [x] Implement the main interaction loop.
+- [x] Handle user input.
+- [x] Validate invalid options.
+- [x] Implement the exit option.
+- [x] Open and merge the pull request.
 
 ## Milestone 03 — Shared State
 
 **Branch:** `feat/session-state`
 
-- [ ] Define the shared state interface.
-- [ ] Declare shared variables using `extern`.
-- [ ] Define shared variables in a single translation unit.
-- [ ] Implement session counters.
-- [ ] Implement session statistics.
-- [ ] Validate state consistency across modules.
-- [ ] Open and merge the pull request.
+- [x] Define the shared state interface.
+- [x] Declare shared variables using `extern`.
+- [x] Define shared variables in a single translation unit.
+- [x] Implement session counters.
+- [x] Implement session statistics.
+- [x] Validate state consistency across modules.
+- [x] Open and merge the pull request.
 
 ## Milestone 04 — System Information
 
 **Branch:** `feat/system-info`
 
-- [ ] Research the Linux `/proc` filesystem.
-- [ ] Define the system information interface.
-- [ ] Implement the system information module.
-- [ ] Retrieve kernel information.
-- [ ] Retrieve system uptime.
-- [ ] Handle file access and reading errors.
-- [ ] Integrate the module into the interactive menu.
-- [ ] Open and merge the pull request.
+- [x] Research the Linux `/proc` filesystem.
+- [x] Define the system information interface.
+- [x] Implement the system information module.
+- [x] Retrieve kernel information.
+- [x] Retrieve system uptime.
+- [x] Handle file access and reading errors.
+- [x] Integrate the module into the interactive menu.
+- [x] Open and merge the pull request.
 
 ## Milestone 05 — Memory Monitor
 

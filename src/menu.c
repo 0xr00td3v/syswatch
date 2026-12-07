@@ -3,6 +3,7 @@
 #include "../include/config.h"
 #include "../include/menu.h"
 #include "../include/state.h"
+#include "../include/system.h"
 
 static void menu_display(void) {
     printf("[1] System Information %s", OTHERLINE);
@@ -46,7 +47,7 @@ static void menu_handle_option(int option) {
         case 1:
             totalOperations++;
             SystemInfoRequests++;
-            printf("Not implemented yet %s", OTHERLINE);
+            interface_system();
             break;
         case 2:
             totalOperations++;

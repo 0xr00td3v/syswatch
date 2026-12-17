@@ -4,6 +4,7 @@
 #include "../include/menu.h"
 #include "../include/state.h"
 #include "../include/system.h"
+#include "../include/memory.h"
 
 static void menu_display(void) {
     printf("[1] System Information %s", OTHERLINE);
@@ -52,7 +53,7 @@ static void menu_handle_option(int option) {
         case 2:
             totalOperations++;
             MemoryRequests++;
-            printf("Not implemented yet %s", OTHERLINE);
+            display_memory();
             break;
         case 3:
             totalOperations++;
